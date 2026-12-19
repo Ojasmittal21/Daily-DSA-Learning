@@ -24,6 +24,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0628-maximum-product-of-three-numbers) |
 | [0705-design-hashset](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0706-design-hashmap) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [0724-find-pivot-index](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0724-find-pivot-index) |
 | [0860-lemonade-change](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0860-lemonade-change) |
 | [0930-binary-subarrays-with-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0930-binary-subarrays-with-sum) |
@@ -314,6 +315,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0455-assign-cookies](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0678-valid-parenthesis-string) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [0860-lemonade-change](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0860-lemonade-change) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -330,6 +332,7 @@
 | [0198-house-robber](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0392-is-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0678-valid-parenthesis-string) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
