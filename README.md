@@ -36,6 +36,7 @@
 | [0992-subarrays-with-k-different-integers](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/1004-max-consecutive-ones-iii) |
 | [1020-number-of-enclaves](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/1020-number-of-enclaves) |
+| [1049-last-stone-weight-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1049-last-stone-weight-ii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -343,6 +344,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0678-valid-parenthesis-string) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
+| [1049-last-stone-weight-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1049-last-stone-weight-ii/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -376,8 +378,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [1049-last-stone-weight-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1049-last-stone-weight-ii/) | Medium |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [1049-last-stone-weight-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1049-last-stone-weight-ii/) | Medium |
 <!---LeetCode Topics End-->
