@@ -18,9 +18,11 @@ public:
             }
         }
         int mini=INT_MAX;
-        for(int i=0;i<=total/2;i++){
-            if(dp[n-1][i]==true){
-                mini=min(mini, abs((total-i)-i));
+        // sum of subset set s1
+        // total/2 as half is s2 
+        for(int s1=0;s1<=total/2;s1++){
+            if(dp[n-1][s1]==true){
+                mini=min(mini, abs((total-s1)-s1));
             }
         }
         return mini;
