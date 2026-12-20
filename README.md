@@ -14,6 +14,7 @@
 | [0051-n-queens](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0063-unique-paths-ii) |
+| [0075-sort-colors](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -63,6 +64,7 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0016-3sum-closest/) | Medium |
+| [0075-sort-colors](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0345-reverse-vowels-of-a-string) |
@@ -221,6 +223,7 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0016-3sum-closest/) | Medium |
+| [0075-sort-colors](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0088-merge-sorted-array) |
 | [0389-find-the-difference](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0389-find-the-difference) |
 | [0455-assign-cookies](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0455-assign-cookies) |
@@ -384,4 +387,12 @@
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1049-last-stone-weight-ii/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
