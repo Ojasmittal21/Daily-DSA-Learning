@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0018-4sum/) | Medium |
 | [0037-sudoku-solver](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0040-combination-sum-ii) |
@@ -67,6 +68,7 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0018-4sum/) | Medium |
 | [0075-sort-colors](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0283-move-zeroes) |
@@ -227,6 +229,7 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0018-4sum/) | Medium |
 | [0075-sort-colors](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0088-merge-sorted-array) |
 | [0389-find-the-difference](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0389-find-the-difference) |
