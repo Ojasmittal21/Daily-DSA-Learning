@@ -25,6 +25,7 @@
 | [0200-number-of-islands](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0283-move-zeroes](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0283-move-zeroes) |
+| [0300-longest-increasing-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0322-coin-change](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0416-partition-equal-subset-sum/) | Medium |
@@ -327,6 +328,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/1004-max-consecutive-ones-iii) |
 ## Queue
 | Problem Name | Difficulty |
@@ -353,6 +355,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0198-house-robber](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0198-house-robber) |
+| [0300-longest-increasing-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0322-coin-change](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0322-coin-change/) | Medium |
 | [0392-is-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0392-is-subsequence) |
@@ -419,4 +422,8 @@
 | ------- | ------- |
 | [0322-coin-change](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0322-coin-change/) | Medium |
 | [0518-coin-change-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0518-coin-change-ii/) | Medium |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0300-longest-increasing-subsequence/) | Medium |
 <!---LeetCode Topics End-->
