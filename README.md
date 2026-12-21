@@ -28,6 +28,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0455-assign-cookies](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0455-assign-cookies) |
 | [0494-target-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0494-target-sum/) | Medium |
+| [0518-coin-change-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0518-coin-change-ii/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0628-maximum-product-of-three-numbers) |
 | [0705-design-hashset](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0706-design-hashmap) |
@@ -350,6 +351,7 @@
 | [0392-is-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0494-target-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0494-target-sum/) | Medium |
+| [0518-coin-change-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0518-coin-change-ii/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0678-valid-parenthesis-string) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1049-last-stone-weight-ii/) | Medium |
@@ -389,6 +391,7 @@
 | [0322-coin-change](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0494-target-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0494-target-sum/) | Medium |
+| [0518-coin-change-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0518-coin-change-ii/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1049-last-stone-weight-ii/) | Medium |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
@@ -408,4 +411,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0322-coin-change](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0322-coin-change/) | Medium |
+| [0518-coin-change-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0518-coin-change-ii/) | Medium |
 <!---LeetCode Topics End-->
