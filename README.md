@@ -27,6 +27,7 @@
 | [0322-coin-change](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0455-assign-cookies](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0455-assign-cookies) |
+| [0494-target-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0494-target-sum/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0628-maximum-product-of-three-numbers) |
 | [0705-design-hashset](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0706-design-hashmap) |
@@ -348,6 +349,7 @@
 | [0322-coin-change](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0322-coin-change/) | Medium |
 | [0392-is-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0494-target-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0494-target-sum/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0678-valid-parenthesis-string) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1049-last-stone-weight-ii/) | Medium |
@@ -363,6 +365,7 @@
 | [0040-combination-sum-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0051-n-queens) |
+| [0494-target-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0494-target-sum/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -385,11 +388,13 @@
 | ------- | ------- |
 | [0322-coin-change](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0494-target-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0494-target-sum/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1049-last-stone-weight-ii/) | Medium |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0494-target-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0494-target-sum/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1049-last-stone-weight-ii/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
