@@ -133,6 +133,7 @@
 | [0830-positions-of-large-groups](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0830-positions-of-large-groups) |
 | [0844-backspace-string-compare](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0844-backspace-string-compare/) | Easy |
 | [1048-longest-string-chain](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1048-longest-string-chain/) | Medium |
+| [1143-longest-common-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/1189-maximum-number-of-balloons) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
@@ -382,6 +383,7 @@
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [1048-longest-string-chain](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1048-longest-string-chain/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1049-last-stone-weight-ii/) | Medium |
+| [1143-longest-common-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -448,4 +450,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0673-number-of-longest-increasing-subsequence/) | Medium |
+## Longest Common Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1143-longest-common-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1143-longest-common-subsequence/) | Medium |
 <!---LeetCode Topics End-->
