@@ -14,11 +14,11 @@ public:
         if(first=a.size() && second==b.size()) return true;
         else return false;
     }
-    static bool comp(string &a, string &b){
-        return a.size()<b.size();
-    }
+    
     int longestStrChain(vector<string>& words) {
-        sort(words.begin(),words.end(),comp);
+    sort(words.begin(),words.end(),[](string &a,string &b){
+            return a.size()<b.size();
+        });        
         int n=words.size();
         int maxi=1;
         vector<int> dp(n,1);
