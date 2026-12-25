@@ -125,6 +125,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0044-wildcard-matching](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0044-wildcard-matching/) | Hard |
 | [0072-edit-distance](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0115-distinct-subsequences/) | Hard |
@@ -318,6 +319,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0025-reverse-nodes-in-k-group) |
+| [0044-wildcard-matching](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0044-wildcard-matching/) | Hard |
 | [0231-power-of-two](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0231-power-of-two) |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -361,6 +363,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0044-wildcard-matching](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0044-wildcard-matching/) | Hard |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0455-assign-cookies](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0678-valid-parenthesis-string) |
@@ -371,6 +374,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0044-wildcard-matching](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0044-wildcard-matching/) | Hard |
 | [0053-maximum-subarray](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0070-climbing-stairs) |
