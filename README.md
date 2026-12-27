@@ -178,6 +178,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0200-number-of-islands](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0207-course-schedule) |
@@ -189,6 +190,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0127-word-ladder](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0200-number-of-islands) |
@@ -307,11 +309,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0116-populating-next-right-pointers-in-each-node) |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0116-populating-next-right-pointers-in-each-node) |
 ## Design
 | Problem Name | Difficulty |
