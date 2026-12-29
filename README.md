@@ -88,6 +88,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0455-assign-cookies) |
+| [0633-sum-of-square-numbers](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0844-backspace-string-compare/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0977-squares-of-a-sorted-array) |
 | [1048-longest-string-chain](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1048-longest-string-chain/) | Medium |
@@ -233,6 +234,7 @@
 | [0231-power-of-two](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0231-power-of-two) |
 | [0368-largest-divisible-subset](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0628-maximum-product-of-three-numbers) |
+| [0633-sum-of-square-numbers](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -374,6 +376,7 @@
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0633-sum-of-square-numbers](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/1004-max-consecutive-ones-iii) |
 ## Queue
 | Problem Name | Difficulty |
