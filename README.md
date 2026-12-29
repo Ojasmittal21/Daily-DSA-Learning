@@ -138,6 +138,7 @@
 | [0044-wildcard-matching](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0044-wildcard-matching/) | Hard |
 | [0072-edit-distance](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0076-minimum-window-substring) |
+| [0091-decode-ways](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0091-decode-ways/) | Medium |
 | [0115-distinct-subsequences](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0115-distinct-subsequences/) | Hard |
 | [0127-word-ladder](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0127-word-ladder) |
 | [0132-palindrome-partitioning-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0132-palindrome-partitioning-ii/) | Hard |
@@ -397,6 +398,7 @@
 | [0063-unique-paths-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0072-edit-distance/) | Medium |
+| [0091-decode-ways](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0091-decode-ways/) | Medium |
 | [0115-distinct-subsequences](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0115-distinct-subsequences/) | Hard |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
