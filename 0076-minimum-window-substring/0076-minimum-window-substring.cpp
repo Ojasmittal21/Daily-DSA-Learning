@@ -1,26 +1,29 @@
 class Solution {
 public:
     string minWindow(string s, string t) {
-        unordered_map<char,int> mp;
-        int l=0,r=0,sind=-1,c=0,minl=INT_MAX;
-        for(auto it:t){
-            mp[it]++;
-        }
+        int l=0, r=0;
+        int formed=0;
+        int minLen=INT_MAX;
+        int start=-1;
+        unordered_map<char,int> mp1,mp2;
+        for(int x:t) mp2[x]++;
+        int required=mp2.size();
         while(r<s.size()){
-            if(mp[s[r]]>0) c++;
-            mp[s[r]]--;
-            while(c==t.size()){
-                if(r-l+1<minl){
-                    minl=r-l+1;
-                    sind=l;
+            mp1[s[r]]++;
+            if(mp2.count(s[r])&& mp1[s[r]]==mp2[s[r]]) formed++;
+
+            while(formed==required){
+                 if(r-l+1<minLen){
+                    minLen=r-l+1;
+                    start=l;
                 }
-                mp[s[l]]++;
-                if(mp[s[l]]>0) c--;
+                mp1[s[l]]--;
+                if(mp2.count(s[l]) && mp1[s[l]]<mp2[s[l]]) formed--;
                 l++;
             }
             r++;
         }
-        if(sind==-1) return "";
-        else return s.substr(sind,minl);
+        if(start==-1) return "";
+        else return s.substr(start, minLen);
     }
 };
