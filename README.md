@@ -21,6 +21,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
 | [0139-word-break](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0139-word-break/) | Medium |
+| [0152-maximum-product-subarray](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0198-house-robber](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0200-number-of-islands) |
@@ -411,6 +412,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
 | [0132-palindrome-partitioning-ii](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0139-word-break](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0139-word-break/) | Medium |
+| [0152-maximum-product-subarray](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0198-house-robber](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/Ojasmittal21/Daily-DSA-Learning/tree/main/0300-longest-increasing-subsequence/) | Medium |
